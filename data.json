@@ -1,7 +1,2503 @@
 {
-  "downloaded": "2026-11-30T18:49:21.466660",
-  "total": 68026,
+  "downloaded": "2026-12-07T18:53:16.485588",
+  "total": 68338,
   "data": [
+    {
+      "art": "Förderung Kulturinitiativen, Zentren",
+      "empfänger": "Zack & Poing - Verein zur Förderung von Artistik, Bewegungskunst und Kultur",
+      "ort": "Dornbirn",
+      "postleitzahl": "6850",
+      "auszahlungsdatum": "2026-12-07 00:00:00 +0000",
+      "auszahlungsbetrag": "0.2e5"
+    },
+    {
+      "art": "Sonstige Zuwendungen an Einzelpersonen zum Medizinstudium",
+      "empfänger": "Anna Maria Galehr",
+      "ort": "Tschagguns",
+      "postleitzahl": "6774",
+      "auszahlungsdatum": "2026-12-07 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1069e4"
+    },
+    {
+      "art": "Sonstige Zuwendungen an Einzelpersonen zum Medizinstudium",
+      "empfänger": "Lena Katharina Hammer",
+      "ort": "Thüringen",
+      "postleitzahl": "6712",
+      "auszahlungsdatum": "2026-12-07 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1069e4"
+    },
+    {
+      "art": "Sonstige Zuwendungen an Einzelpersonen zum Medizinstudium",
+      "empfänger": "Angelika Schäfer",
+      "ort": "Satteins",
+      "postleitzahl": "6822",
+      "auszahlungsdatum": "2026-12-07 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1069e4"
+    },
+    {
+      "art": "Förderung Wanderwegeinfrastruktur",
+      "empfänger": "Alpenverein Vorarlberg",
+      "ort": "Bludenz",
+      "postleitzahl": "6700",
+      "auszahlungsdatum": "2026-12-07 00:00:00 +0000",
+      "auszahlungsbetrag": "0.699e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Spielwiese-Verein zur Kinderbetreuung ",
+      "ort": "Feldkirch",
+      "postleitzahl": "6800",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.848806e4"
+    },
+    {
+      "art": "Soziale Staffelung der Betreuungstarife in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Bürs ",
+      "ort": "Bürs",
+      "postleitzahl": "6706",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.25275e3"
+    },
+    {
+      "art": "Förderung von Spielgruppen",
+      "empfänger": "Waldspielgruppe Kummenberg ",
+      "ort": "Götzis",
+      "postleitzahl": "6840",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.11213e4"
+    },
+    {
+      "art": "Breitbandförderungen in Gemeinden",
+      "empfänger": "Stadtgemeinde Hohenems",
+      "ort": "Hohenems",
+      "postleitzahl": "6845",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1578538e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Lingenau ",
+      "ort": "Lingenau",
+      "postleitzahl": "6951",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1727927e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Lingenau ",
+      "ort": "Lingenau",
+      "postleitzahl": "6951",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.988449e4"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Joy - christlicher Verein zum Dienst an der Familie ",
+      "ort": "Rankweil",
+      "postleitzahl": "6830",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.788137e4"
+    },
+    {
+      "art": "Soziale Staffelung der Betreuungstarife in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Bürs ",
+      "ort": "Bürs",
+      "postleitzahl": "6706",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.2e2"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Krumbach ",
+      "ort": "Krumbach",
+      "postleitzahl": "6942",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1290298e5"
+    },
+    {
+      "art": "Soziale Staffelung der Betreuungstarife in elementarpädagogischen Einrichtungen",
+      "empfänger": "Landeshauptstadt Bregenz",
+      "ort": "Bregenz",
+      "postleitzahl": "6900",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.98e3"
+    },
+    {
+      "art": "Soziale Staffelung der Betreuungstarife in elementarpädagogischen Einrichtungen",
+      "empfänger": "Landeshauptstadt Bregenz",
+      "ort": "Bregenz",
+      "postleitzahl": "6900",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.957849e4"
+    },
+    {
+      "art": "Soziale Staffelung der Betreuungstarife in elementarpädagogischen Einrichtungen",
+      "empfänger": "Landeshauptstadt Bregenz",
+      "ort": "Bregenz",
+      "postleitzahl": "6900",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.580315e4"
+    },
+    {
+      "art": "Soziale Staffelung der Betreuungstarife in elementarpädagogischen Einrichtungen",
+      "empfänger": "Landeshauptstadt Bregenz",
+      "ort": "Bregenz",
+      "postleitzahl": "6900",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.108e4"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "KinderGartenHaus Bregenz - Verein zur Erhaltung einer selbstorganisierten Kinderbetreuung",
+      "ort": "Bregenz",
+      "postleitzahl": "6900",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1397537e5"
+    },
+    {
+      "art": "Förderung v. Qualverb. In Beherbergung",
+      "empfänger": "Hostenkamp Tanja Appartements Drei Wannen",
+      "ort": "Damüls",
+      "postleitzahl": "6884",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.716e4"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Sulzberg ",
+      "ort": "Sulzberg",
+      "postleitzahl": "6934",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.507983e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Sibratsgfäll ",
+      "ort": "Sibratsgfäll",
+      "postleitzahl": "6952",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1262086e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Gaißau ",
+      "ort": "Gaißau",
+      "postleitzahl": "6974",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.4978676e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Reuthe ",
+      "ort": "Reuthe",
+      "postleitzahl": "6870",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.834927e4"
+    },
+    {
+      "art": "Chancen im Sport für Kinder und Jugendliche",
+      "empfänger": "Vorarlberger Kinderdorf",
+      "ort": "Bregenz",
+      "postleitzahl": "6900",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.425e4"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Riefensberg ",
+      "ort": "Riefensberg",
+      "postleitzahl": "6943",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1142676e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Bizau ",
+      "ort": "Bizau",
+      "postleitzahl": "6874",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1677499e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Lech ",
+      "ort": "Lech",
+      "postleitzahl": "6764",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.4124959e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Lech ",
+      "ort": "Lech",
+      "postleitzahl": "6764",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.2650976e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Damüls ",
+      "ort": "Damüls",
+      "postleitzahl": "6884",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.319649e4"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde St. Gallenkirch ",
+      "ort": "St. Gallenkirch",
+      "postleitzahl": "6791",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.3815355e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Spielkiste-Schlins, Kinderbetreuungseinrichtung ",
+      "ort": "Schlins",
+      "postleitzahl": "6824",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.2211706e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Damüls ",
+      "ort": "Damüls",
+      "postleitzahl": "6884",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.477227e4"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Schulträgerverein der Kreuzschwestern - Institut St. Josef ",
+      "ort": "Feldkirch",
+      "postleitzahl": "6800",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.115096e4"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde St. Gallenkirch ",
+      "ort": "St. Gallenkirch",
+      "postleitzahl": "6791",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.392542e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Blons ",
+      "ort": "Blons",
+      "postleitzahl": "6723",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.750589e4"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde St. Gallenkirch ",
+      "ort": "St. Gallenkirch",
+      "postleitzahl": "6791",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.2755469e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Pfarramt Hl. Kreuz ",
+      "ort": "Bludenz",
+      "postleitzahl": "6700",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.2618476e5"
+    },
+    {
+      "art": "Förderung v. Qualverb. In Beherbergung",
+      "empfänger": "Reininger Hotelmanagement GmbH ",
+      "ort": "Dornbirn",
+      "postleitzahl": "6850",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.3064e4"
+    },
+    {
+      "art": "Förderung von Werbeaktivitäten in der Nahversorgung",
+      "empfänger": "WIGE Bludenz (Wirtschafts- und Werbegemeinschaft)",
+      "ort": "Bludenz",
+      "postleitzahl": "6700",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1385742e5"
+    },
+    {
+      "art": "Chancen im Sport für Kinder und Jugendliche",
+      "empfänger": "SSV Dornbirn/Schoren",
+      "ort": "Dornbirn",
+      "postleitzahl": "6850",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.425e4"
+    },
+    {
+      "art": "Jugendprojektförderungen",
+      "empfänger": "Sozialdienste Lustenau gem. GmbH",
+      "ort": "Lustenau",
+      "postleitzahl": "6890",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.11e4"
+    },
+    {
+      "art": "Chancen im Sport für Kinder und Jugendliche",
+      "empfänger": "Handballclub Lustenau",
+      "ort": "Lustenau",
+      "postleitzahl": "6890",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.306e4"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Fußach ",
+      "ort": "Fußach",
+      "postleitzahl": "6972",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.5991433e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Sozialzentrum Altach Gemeinnützige GmbH ",
+      "ort": "Altach",
+      "postleitzahl": "6844",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.14765683e6"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Riefensberg ",
+      "ort": "Riefensberg",
+      "postleitzahl": "6943",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.642078e4"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Fußach ",
+      "ort": "Fußach",
+      "postleitzahl": "6972",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.9254262e5"
+    },
+    {
+      "art": "Förderung von Sportveranstaltungen",
+      "empfänger": "SEG Sport Event GmbH",
+      "ort": "Hohenems",
+      "postleitzahl": "6845",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.8e4"
+    },
+    {
+      "art": "Breitband Austria 2020",
+      "empfänger": "illwerke vkw AG ",
+      "ort": "Bregenz",
+      "postleitzahl": "6900",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.13586075e6"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Langen bei Bregenz ",
+      "ort": "Langen bei Bregenz",
+      "postleitzahl": "6932",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.2928284e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Verein für Waldorfpädagogik Bregenz ",
+      "ort": "Bregenz",
+      "postleitzahl": "6900",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1924061e5"
+    },
+    {
+      "art": "Förderung Abwasserentsorgung in der Siedlungswasserwirtschaft",
+      "empfänger": "Gemeinde Brand",
+      "ort": "Brand",
+      "postleitzahl": "6708",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.560216e4"
+    },
+    {
+      "art": "Förderung Abwasserentsorgung in der Siedlungswasserwirtschaft",
+      "empfänger": "Gemeinde Zwischenwasser",
+      "ort": "Zwischenwasser",
+      "postleitzahl": "6835",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.4213046e5"
+    },
+    {
+      "art": "Förderung Wasserversorgung in der Siedlungswasserwirtschaft",
+      "empfänger": "Wassergenossenschaft Mellau",
+      "ort": "Mellau",
+      "postleitzahl": "6881",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.2131811e5"
+    },
+    {
+      "art": "Förderung Abwasserentsorgung in der Siedlungswasserwirtschaft",
+      "empfänger": "Gemeinde Zwischenwasser",
+      "ort": "Zwischenwasser",
+      "postleitzahl": "6835",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.3363e5"
+    },
+    {
+      "art": "Förderung Abwasserentsorgung in der Siedlungswasserwirtschaft",
+      "empfänger": "Deutscher Alpenverein - Sektion Mannheim",
+      "ort": "MANNHEIM",
+      "postleitzahl": "68309",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.29322e5"
+    },
+    {
+      "art": "Förderung Wasserversorgung in der Siedlungswasserwirtschaft",
+      "empfänger": "Deutscher Alpenverein - Sektion Mannheim",
+      "ort": "MANNHEIM",
+      "postleitzahl": "68309",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1437878e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Lingenau ",
+      "ort": "Lingenau",
+      "postleitzahl": "6951",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.3883793e5"
+    },
+    {
+      "art": "Förderung d.betriebl.Forschung u.Entwicklung",
+      "empfänger": "gbd LAB ",
+      "ort": "Dornbirn",
+      "postleitzahl": "6850",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.2001062e5"
+    },
+    {
+      "art": "Förderung Musik",
+      "empfänger": "Konstantin Kräutler-Horvath",
+      "ort": "Dornbirn",
+      "postleitzahl": "6850",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.15e4"
+    },
+    {
+      "art": "Förderung von wirtschaftspolitischen Projekten, Veranstaltungen u. Organisationen",
+      "empfänger": "CampusVäre - Creative Institute Vorarlberg GmbH",
+      "ort": "Dornbirn",
+      "postleitzahl": "6850",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.45e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Landeshauptstadt Bregenz",
+      "ort": "Bregenz",
+      "postleitzahl": "6900",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.6652881e6"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Fußach ",
+      "ort": "Fußach",
+      "postleitzahl": "6972",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.14029117e6"
+    },
+    {
+      "art": "Förderung von wirtschaftspolitischen Projekten, Veranstaltungen u. Organisationen",
+      "empfänger": "Werkraum Bregenzerwald GmbH",
+      "ort": "Andelsbuch",
+      "postleitzahl": "6866",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.5e4"
+    },
+    {
+      "art": "Energieeffizienz und Erneuerbare in KMU",
+      "empfänger": "Kommunalkredit Public Consulting GmbH",
+      "ort": "Wien",
+      "postleitzahl": "1090",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.9791e4"
+    },
+    {
+      "art": "Förderung Baukulturelles Erbe - Denkmalpflege",
+      "empfänger": "Christian Pösel",
+      "ort": "Vandans",
+      "postleitzahl": "6773",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.178e4"
+    },
+    {
+      "art": "Förderung von Jugendorganisationen",
+      "empfänger": "Chorverband Vorarlberg ",
+      "ort": "Feldkirch",
+      "postleitzahl": "6800",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.893777e4"
+    },
+    {
+      "art": "Förderung von Jugendorganisationen",
+      "empfänger": "Multiethnische Jugend Österreich, Landesorganisation Vorarlberg Muslimische Jugend Österreich",
+      "ort": "Bregenz",
+      "postleitzahl": "6900",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.986988e4"
+    },
+    {
+      "art": "Förderung von Jugendorganisationen",
+      "empfänger": "Österreichische Wasserrettung Landesverband Vorarlberg",
+      "ort": "Bregenz",
+      "postleitzahl": "6900",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.949986e4"
+    },
+    {
+      "art": "Förderung von Jugendorganisationen",
+      "empfänger": "Aktion Kritischer Schüler-innen Vorarlberg ",
+      "ort": "Feldkirch",
+      "postleitzahl": "6800",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.90608e4"
+    },
+    {
+      "art": "Förderung von Jugendorganisationen",
+      "empfänger": "Landjugend Jungbauernschaft Vorarlberg ",
+      "ort": "Bregenz",
+      "postleitzahl": "6900",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1621594e5"
+    },
+    {
+      "art": "Förderung des Musikschulwesens und der Musikausbildung in Vorarlberg",
+      "empfänger": "Musikschule am Hofsteig",
+      "ort": "Wolfurt",
+      "postleitzahl": "6922",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.29698e5"
+    },
+    {
+      "art": "Förderung des Musikschulwesens und der Musikausbildung in Vorarlberg",
+      "empfänger": "Stadt Bludenz",
+      "ort": "Bludenz",
+      "postleitzahl": "6700",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.7664e4"
+    },
+    {
+      "art": "Förderung des Musikschulwesens und der Musikausbildung in Vorarlberg",
+      "empfänger": "Musikschule Blumenegg Großes Walsertal",
+      "ort": "Thüringerberg",
+      "postleitzahl": "6721",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.958e4"
+    },
+    {
+      "art": "Förderung von Jugendorganisationen",
+      "empfänger": "Junge ÖVP Vorarlberg ",
+      "ort": "Bregenz",
+      "postleitzahl": "6900",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1073257e5"
+    },
+    {
+      "art": "Förderung des Musikschulwesens und der Musikausbildung in Vorarlberg",
+      "empfänger": "Musikschule Brandnertal",
+      "ort": "Bürs",
+      "postleitzahl": "6706",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.2874e4"
+    },
+    {
+      "art": "Förderung des Musikschulwesens und der Musikausbildung in Vorarlberg",
+      "empfänger": "Musikschule Bregenz",
+      "ort": "Bregenz",
+      "postleitzahl": "6900",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.34488e5"
+    },
+    {
+      "art": "Förderung des Musikschulwesens und der Musikausbildung in Vorarlberg",
+      "empfänger": "Musikschule Bregenzerwald",
+      "ort": "Egg",
+      "postleitzahl": "6863",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.958e4"
+    },
+    {
+      "art": "Förderung von Jugendorganisationen",
+      "empfänger": "Schülerunion Vorarlberg ",
+      "ort": "Feldkirch",
+      "postleitzahl": "6800",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1610136e5"
+    },
+    {
+      "art": "Förderung des Musikschulwesens und der Musikausbildung in Vorarlberg",
+      "empfänger": "Musikschule Dornbirn",
+      "ort": "Dornbirn",
+      "postleitzahl": "6850",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.36404e5"
+    },
+    {
+      "art": "Förderung des Musikschulwesens und der Musikausbildung in Vorarlberg",
+      "empfänger": "Amt/Musikschule der Stadt Feldkirch ",
+      "ort": "Feldkirch",
+      "postleitzahl": "6800",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.44068e5"
+    },
+    {
+      "art": "Förderung von Jugendorganisationen",
+      "empfänger": "Naturfreunde Vorarlberg ",
+      "ort": "Bregenz",
+      "postleitzahl": "6900",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.2376873e5"
+    },
+    {
+      "art": "Förderung des Musikschulwesens und der Musikausbildung in Vorarlberg",
+      "empfänger": "Musikschule Hard ",
+      "ort": "Hard",
+      "postleitzahl": "6971",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.11496e5"
+    },
+    {
+      "art": "Förderung von Jugendorganisationen",
+      "empfänger": "Österreichischer Gewerkschaftsbund Landesorganisation Vorarlberg",
+      "ort": "Feldkirch",
+      "postleitzahl": "6800",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.150685e5"
+    },
+    {
+      "art": "Förderung des Musikschulwesens und der Musikausbildung in Vorarlberg",
+      "empfänger": "Musikschule Klostertal",
+      "ort": "Innerbraz",
+      "postleitzahl": "6751",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.5748e4"
+    },
+    {
+      "art": "Förderung von Jugendorganisationen",
+      "empfänger": "Landesfeuerwehrverband Vorarlberg ",
+      "ort": "Feldkirch",
+      "postleitzahl": "6800",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.4652529e5"
+    },
+    {
+      "art": "Förderung des Musikschulwesens und der Musikausbildung in Vorarlberg",
+      "empfänger": "Rheintalische Musikschule Lustenau",
+      "ort": "Lustenau",
+      "postleitzahl": "6890",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.2874e5"
+    },
+    {
+      "art": "Förderung von Jugendorganisationen",
+      "empfänger": "Katholische Jugend und Jungschar Vorarlberg",
+      "ort": "Feldkirch",
+      "postleitzahl": "6800",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.7201511e5"
+    },
+    {
+      "art": "Förderung des Musikschulwesens und der Musikausbildung in Vorarlberg",
+      "empfänger": "Musikschule Montafon",
+      "ort": "Schruns",
+      "postleitzahl": "6780",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.17244e5"
+    },
+    {
+      "art": "Förderung des Musikschulwesens und der Musikausbildung in Vorarlberg",
+      "empfänger": "Musikschule Rankweil-Vorderland",
+      "ort": "Rankweil",
+      "postleitzahl": "6830",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1916e5"
+    },
+    {
+      "art": "Förderung des Musikschulwesens und der Musikausbildung in Vorarlberg",
+      "empfänger": "Musikschule Mittleres Rheintal Gemeinnützige GmbH Tonart Musikschule",
+      "ort": "Hohenems",
+      "postleitzahl": "6845",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.26824e5"
+    },
+    {
+      "art": "Förderung des Musikschulwesens und der Musikausbildung in Vorarlberg",
+      "empfänger": "Musikschule Walgau",
+      "ort": "Nenzing",
+      "postleitzahl": "6710",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.30656e5"
+    },
+    {
+      "art": "Förderung von Jugendorganisationen",
+      "empfänger": "Vorarlberger Blasmusikverband ",
+      "ort": "Feldkirch",
+      "postleitzahl": "6800",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.5942752e5"
+    },
+    {
+      "art": "Förderung von Jugendorganisationen",
+      "empfänger": "Vorarlberger Pfadfinder und Pfadfinderinnen ",
+      "ort": "Dornbirn",
+      "postleitzahl": "6850",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.5954209e5"
+    },
+    {
+      "art": "Förderung von Jugendorganisationen",
+      "empfänger": "Vorarlberger Mittelschülercartellverband ",
+      "ort": "Bregenz",
+      "postleitzahl": "6900",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.951796e4"
+    },
+    {
+      "art": "Förderung der Lebensmittel-Nahversorgung",
+      "empfänger": "Hörburger Joachim Landkaufhaus",
+      "ort": "Riefensberg",
+      "postleitzahl": "6943",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.27e5"
+    },
+    {
+      "art": "Förderung der Lebensmittel-Nahversorgung",
+      "empfänger": "Hollenstein Helmut",
+      "ort": "Dornbirn",
+      "postleitzahl": "6850",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.275e5"
+    },
+    {
+      "art": "Förderung der Lebensmittel-Nahversorgung",
+      "empfänger": "Konsum Bizau e.Gen.",
+      "ort": "Bizau",
+      "postleitzahl": "6874",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.6e4"
+    },
+    {
+      "art": "Förderung der Lebensmittel-Nahversorgung",
+      "empfänger": "Hammerer Annemarie SPAR Hammerer",
+      "ort": "Egg",
+      "postleitzahl": "6863",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1e5"
+    },
+    {
+      "art": "Förderung der Lebensmittel-Nahversorgung",
+      "empfänger": "Natter Klaus Bäckerei und Lebensmittel e.U. Dorfladen Lingenau Klaus Natter",
+      "ort": "Lingenau (Vbg.)",
+      "postleitzahl": "6951",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.275e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Weiler ",
+      "ort": "Weiler",
+      "postleitzahl": "6837",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.5563255e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Joy - christlicher Verein zum Dienst an der Familie ",
+      "ort": "Rankweil",
+      "postleitzahl": "6830",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1177557e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Thüringerberg ",
+      "ort": "Thüringerberg",
+      "postleitzahl": "6721",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.2530457e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Weiler ",
+      "ort": "Weiler",
+      "postleitzahl": "6837",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.7037112e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Thüringerberg ",
+      "ort": "Thüringerberg",
+      "postleitzahl": "6721",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1915704e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Mittelberg ",
+      "ort": "Riezlern",
+      "postleitzahl": "6991",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.10736037e6"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Thüringerberg ",
+      "ort": "Thüringerberg",
+      "postleitzahl": "6721",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.2328532e5"
+    },
+    {
+      "art": "Förderung wissenschaftlicher Arbeiten (Projekte, Publikationen, Veranstaltungen…)",
+      "empfänger": "Universität Innsbruck",
+      "ort": "Innsbruck",
+      "postleitzahl": "6020",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1799639e5"
+    },
+    {
+      "art": "Förderung wissenschaftlicher Arbeiten (Projekte, Publikationen, Veranstaltungen…)",
+      "empfänger": "Studien Verlag Ges.m.b.H.",
+      "ort": "Innsbruck",
+      "postleitzahl": "6020",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.15e4"
+    },
+    {
+      "art": "Ankaufsförderung von Diplom- bzw. Masterarbeiten und Dissertationen mit Vorarlberg-Bezug",
+      "empfänger": "Hannah Lea Jutz",
+      "ort": "Dornbirn",
+      "postleitzahl": "6850",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.3e3"
+    },
+    {
+      "art": "Förderung wissenschaftlicher Arbeiten (Projekte, Publikationen, Veranstaltungen…)",
+      "empfänger": "Harald Walser",
+      "ort": "Altach",
+      "postleitzahl": "6844",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.2e4"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "MediKids Feldkirch ",
+      "ort": "Feldkirch",
+      "postleitzahl": "6800",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1466911e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Österreichische Kinderfreunde, Ortsgruppe Mäder ",
+      "ort": "Mäder",
+      "postleitzahl": "6841",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.995129e4"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "MediKids Feldkirch ",
+      "ort": "Feldkirch",
+      "postleitzahl": "6800",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.2250295e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Österreichische Kinderfreunde, Landesorganisation Vorarlberg ",
+      "ort": "Bregenz",
+      "postleitzahl": "6900",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1217126e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Österreichische Kinderfreunde, Landesorganisation Vorarlberg ",
+      "ort": "Bregenz",
+      "postleitzahl": "6900",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.370396e5"
+    },
+    {
+      "art": "Förderung d.betriebl.Forschung u.Entwicklung",
+      "empfänger": "subdron ",
+      "ort": "Lauterach",
+      "postleitzahl": "6923",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.3535e5"
+    },
+    {
+      "art": "Förderung der Lebensmittel-Nahversorgung",
+      "empfänger": "Ehrne Denise Ehrne Denise",
+      "ort": "Zwischenwasser",
+      "postleitzahl": "6835",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1375e5"
+    },
+    {
+      "art": "Förderung Abwasserentsorgung in der Siedlungswasserwirtschaft",
+      "empfänger": "Gemeinde Brand",
+      "ort": "Brand",
+      "postleitzahl": "6708",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1067188e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Langen bei Bregenz ",
+      "ort": "Langen bei Bregenz",
+      "postleitzahl": "6932",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.2928284e5"
+    },
+    {
+      "art": "Förderung von Sportveranstaltungen",
+      "empfänger": "SEG Sport Event GmbH",
+      "ort": "Hohenems",
+      "postleitzahl": "6845",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.8e4"
+    },
+    {
+      "art": "Breitband Austria 2020",
+      "empfänger": "illwerke vkw AG ",
+      "ort": "Bregenz",
+      "postleitzahl": "6900",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.13586075e6"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Fußach ",
+      "ort": "Fußach",
+      "postleitzahl": "6972",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.5991433e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Sozialzentrum Altach Gemeinnützige GmbH ",
+      "ort": "Altach",
+      "postleitzahl": "6844",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.14765683e6"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Riefensberg ",
+      "ort": "Riefensberg",
+      "postleitzahl": "6943",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.642078e4"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Fußach ",
+      "ort": "Fußach",
+      "postleitzahl": "6972",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.9254262e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Damüls ",
+      "ort": "Damüls",
+      "postleitzahl": "6884",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.319649e4"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde St. Gallenkirch ",
+      "ort": "St. Gallenkirch",
+      "postleitzahl": "6791",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.3815355e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Spielkiste-Schlins, Kinderbetreuungseinrichtung ",
+      "ort": "Schlins",
+      "postleitzahl": "6824",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.2211706e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Damüls ",
+      "ort": "Damüls",
+      "postleitzahl": "6884",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.477227e4"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Schulträgerverein der Kreuzschwestern - Institut St. Josef ",
+      "ort": "Feldkirch",
+      "postleitzahl": "6800",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.115096e4"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde St. Gallenkirch ",
+      "ort": "St. Gallenkirch",
+      "postleitzahl": "6791",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.392542e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Blons ",
+      "ort": "Blons",
+      "postleitzahl": "6723",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.750589e4"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde St. Gallenkirch ",
+      "ort": "St. Gallenkirch",
+      "postleitzahl": "6791",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.2755469e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Pfarramt Hl. Kreuz ",
+      "ort": "Bludenz",
+      "postleitzahl": "6700",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.2618476e5"
+    },
+    {
+      "art": "Förderung v. Qualverb. In Beherbergung",
+      "empfänger": "Reininger Hotelmanagement GmbH ",
+      "ort": "Dornbirn",
+      "postleitzahl": "6850",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.3064e4"
+    },
+    {
+      "art": "Förderung von Werbeaktivitäten in der Nahversorgung",
+      "empfänger": "WIGE Bludenz (Wirtschafts- und Werbegemeinschaft)",
+      "ort": "Bludenz",
+      "postleitzahl": "6700",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1385742e5"
+    },
+    {
+      "art": "Chancen im Sport für Kinder und Jugendliche",
+      "empfänger": "SSV Dornbirn/Schoren",
+      "ort": "Dornbirn",
+      "postleitzahl": "6850",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.425e4"
+    },
+    {
+      "art": "Jugendprojektförderungen",
+      "empfänger": "Sozialdienste Lustenau gem. GmbH",
+      "ort": "Lustenau",
+      "postleitzahl": "6890",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.11e4"
+    },
+    {
+      "art": "Chancen im Sport für Kinder und Jugendliche",
+      "empfänger": "Handballclub Lustenau",
+      "ort": "Lustenau",
+      "postleitzahl": "6890",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.306e4"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Verein für Waldorfpädagogik Bregenz ",
+      "ort": "Bregenz",
+      "postleitzahl": "6900",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1924061e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Spielwiese-Verein zur Kinderbetreuung ",
+      "ort": "Feldkirch",
+      "postleitzahl": "6800",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.848806e4"
+    },
+    {
+      "art": "Soziale Staffelung der Betreuungstarife in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Bürs ",
+      "ort": "Bürs",
+      "postleitzahl": "6706",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.25275e3"
+    },
+    {
+      "art": "Förderung von Spielgruppen",
+      "empfänger": "Waldspielgruppe Kummenberg ",
+      "ort": "Götzis",
+      "postleitzahl": "6840",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.11213e4"
+    },
+    {
+      "art": "Breitbandförderungen in Gemeinden",
+      "empfänger": "Stadtgemeinde Hohenems",
+      "ort": "Hohenems",
+      "postleitzahl": "6845",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1578538e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Joy - christlicher Verein zum Dienst an der Familie ",
+      "ort": "Rankweil",
+      "postleitzahl": "6830",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.788137e4"
+    },
+    {
+      "art": "Soziale Staffelung der Betreuungstarife in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Bürs ",
+      "ort": "Bürs",
+      "postleitzahl": "6706",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.2e2"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Krumbach ",
+      "ort": "Krumbach",
+      "postleitzahl": "6942",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1290298e5"
+    },
+    {
+      "art": "Soziale Staffelung der Betreuungstarife in elementarpädagogischen Einrichtungen",
+      "empfänger": "Landeshauptstadt Bregenz",
+      "ort": "Bregenz",
+      "postleitzahl": "6900",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.98e3"
+    },
+    {
+      "art": "Soziale Staffelung der Betreuungstarife in elementarpädagogischen Einrichtungen",
+      "empfänger": "Landeshauptstadt Bregenz",
+      "ort": "Bregenz",
+      "postleitzahl": "6900",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.957849e4"
+    },
+    {
+      "art": "Soziale Staffelung der Betreuungstarife in elementarpädagogischen Einrichtungen",
+      "empfänger": "Landeshauptstadt Bregenz",
+      "ort": "Bregenz",
+      "postleitzahl": "6900",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.580315e4"
+    },
+    {
+      "art": "Soziale Staffelung der Betreuungstarife in elementarpädagogischen Einrichtungen",
+      "empfänger": "Landeshauptstadt Bregenz",
+      "ort": "Bregenz",
+      "postleitzahl": "6900",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.108e4"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "KinderGartenHaus Bregenz - Verein zur Erhaltung einer selbstorganisierten Kinderbetreuung",
+      "ort": "Bregenz",
+      "postleitzahl": "6900",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1397537e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Lingenau ",
+      "ort": "Lingenau",
+      "postleitzahl": "6951",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1727927e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Lingenau ",
+      "ort": "Lingenau",
+      "postleitzahl": "6951",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.988449e4"
+    },
+    {
+      "art": "Förderung v. Qualverb. In Beherbergung",
+      "empfänger": "Hostenkamp Tanja Appartements Drei Wannen",
+      "ort": "Damüls",
+      "postleitzahl": "6884",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.716e4"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Sulzberg ",
+      "ort": "Sulzberg",
+      "postleitzahl": "6934",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.507983e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Sibratsgfäll ",
+      "ort": "Sibratsgfäll",
+      "postleitzahl": "6952",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1262086e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Gaißau ",
+      "ort": "Gaißau",
+      "postleitzahl": "6974",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.4978676e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Reuthe ",
+      "ort": "Reuthe",
+      "postleitzahl": "6870",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.834927e4"
+    },
+    {
+      "art": "Chancen im Sport für Kinder und Jugendliche",
+      "empfänger": "Vorarlberger Kinderdorf",
+      "ort": "Bregenz",
+      "postleitzahl": "6900",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.425e4"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Riefensberg ",
+      "ort": "Riefensberg",
+      "postleitzahl": "6943",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1142676e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Bizau ",
+      "ort": "Bizau",
+      "postleitzahl": "6874",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1677499e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Lech ",
+      "ort": "Lech",
+      "postleitzahl": "6764",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.4124959e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Lech ",
+      "ort": "Lech",
+      "postleitzahl": "6764",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.2650976e5"
+    },
+    {
+      "art": "Förderung Abwasserentsorgung in der Siedlungswasserwirtschaft",
+      "empfänger": "Gemeinde Brand",
+      "ort": "Brand",
+      "postleitzahl": "6708",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.560216e4"
+    },
+    {
+      "art": "Förderung Abwasserentsorgung in der Siedlungswasserwirtschaft",
+      "empfänger": "Gemeinde Zwischenwasser",
+      "ort": "Zwischenwasser",
+      "postleitzahl": "6835",
+      "auszahlungsdatum": "2026-12-04 00:00:00 +0000",
+      "auszahlungsbetrag": "0.4213046e5"
+    },
+    {
+      "art": "kostenreduzierte Rechtsberatung für Frauen",
+      "empfänger": "Einsle Anita Maria Dr.",
+      "ort": "Bregenz",
+      "postleitzahl": "6900",
+      "auszahlungsdatum": "2026-12-03 00:00:06 +0000",
+      "auszahlungsbetrag": "0.715e2"
+    },
+    {
+      "art": "Arbeitsmarktförderung",
+      "empfänger": "Ausbildungszentrum Vorarlberg GmbH",
+      "ort": "Hohenems",
+      "postleitzahl": "6845",
+      "auszahlungsdatum": "2026-12-03 00:00:00 +0000",
+      "auszahlungsbetrag": "0.30366112e6"
+    },
+    {
+      "art": "Förderung Bildende Kunst - Foto",
+      "empfänger": "Dominik Buder",
+      "ort": "Bregenz",
+      "postleitzahl": "6900",
+      "auszahlungsdatum": "2026-12-03 00:00:00 +0000",
+      "auszahlungsbetrag": "0.25e3"
+    },
+    {
+      "art": "Förderung Bildende Kunst - Foto",
+      "empfänger": "Domingo Geronimo Mattle",
+      "ort": "Bregenz",
+      "postleitzahl": "6900",
+      "auszahlungsdatum": "2026-12-03 00:00:00 +0000",
+      "auszahlungsbetrag": "0.25e3"
+    },
+    {
+      "art": "Förderung Bildende Kunst - Foto",
+      "empfänger": "Sarah Rinderer",
+      "ort": "Wien",
+      "postleitzahl": "1040",
+      "auszahlungsdatum": "2026-12-03 00:00:00 +0000",
+      "auszahlungsbetrag": "0.14308e3"
+    },
+    {
+      "art": "Förderung Kulturinitiativen, Zentren",
+      "empfänger": "Friendship.is GmbH",
+      "ort": "Wien",
+      "postleitzahl": "1050",
+      "auszahlungsdatum": "2026-12-03 00:00:00 +0000",
+      "auszahlungsbetrag": "0.5e4"
+    },
+    {
+      "art": "Förderung Bildende Kunst - Foto",
+      "empfänger": "Nina Teresa Loacker",
+      "ort": "Götzis",
+      "postleitzahl": "6840",
+      "auszahlungsdatum": "2026-12-03 00:00:00 +0000",
+      "auszahlungsbetrag": "0.25e3"
+    },
+    {
+      "art": "Förderung Bildende Kunst - Foto",
+      "empfänger": "Antonia Felicitas Boss",
+      "ort": "Bregenz",
+      "postleitzahl": "6900",
+      "auszahlungsdatum": "2026-12-03 00:00:00 +0000",
+      "auszahlungsbetrag": "0.25e3"
+    },
+    {
+      "art": "Förderung Bildende Kunst - Foto",
+      "empfänger": "Mathias Garnitschnig",
+      "ort": "Bregenz",
+      "postleitzahl": "6900",
+      "auszahlungsdatum": "2026-12-03 00:00:00 +0000",
+      "auszahlungsbetrag": "0.25e3"
+    },
+    {
+      "art": "Förderung Bildende Kunst - Foto",
+      "empfänger": "Manfred Egender",
+      "ort": "Bregenz",
+      "postleitzahl": "6900",
+      "auszahlungsdatum": "2026-12-03 00:00:00 +0000",
+      "auszahlungsbetrag": "0.25e3"
+    },
+    {
+      "art": "Bundesländerübergreifende Förderungsmaßn. (Bundesverbände)",
+      "empfänger": "Maschinenring Österreich",
+      "ort": "Linz",
+      "postleitzahl": "4020",
+      "auszahlungsdatum": "2026-12-03 00:00:00 +0000",
+      "auszahlungsbetrag": "0.156839e4"
+    },
+    {
+      "art": "Bundesländerübergreifende Förderungsmaßn. (Bundesverbände)",
+      "empfänger": "Österreichischer Biomasse-Verband",
+      "ort": "Wien",
+      "postleitzahl": "1010",
+      "auszahlungsdatum": "2026-12-03 00:00:00 +0000",
+      "auszahlungsbetrag": "0.13198e3"
+    },
+    {
+      "art": "Entwicklungszusammenarbeit",
+      "empfänger": "Patenprojekt Katete School Girls",
+      "ort": "Dornbirn",
+      "postleitzahl": "6850",
+      "auszahlungsdatum": "2026-12-03 00:00:00 +0000",
+      "auszahlungsbetrag": "0.3e4"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Sulz ",
+      "ort": "Sulz",
+      "postleitzahl": "6832",
+      "auszahlungsdatum": "2026-12-03 00:00:00 +0000",
+      "auszahlungsbetrag": "0.14069706e6"
+    },
+    {
+      "art": "Entwicklungszusammenarbeit",
+      "empfänger": "\"Südwind - Verein für entwicklungspolitische Bildungs- und Öffentlichkeitsarbeit - Vorarlberg\"",
+      "ort": "Feldkirch",
+      "postleitzahl": "6800",
+      "auszahlungsdatum": "2026-12-03 00:00:00 +0000",
+      "auszahlungsbetrag": "0.13e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Viktorsberg ",
+      "ort": "Viktorsberg",
+      "postleitzahl": "6836",
+      "auszahlungsdatum": "2026-12-03 00:00:00 +0000",
+      "auszahlungsbetrag": "0.588983e4"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Viktorsberg ",
+      "ort": "Viktorsberg",
+      "postleitzahl": "6836",
+      "auszahlungsdatum": "2026-12-03 00:00:00 +0000",
+      "auszahlungsbetrag": "0.789278e4"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Übersaxen ",
+      "ort": "Übersaxen",
+      "postleitzahl": "6834",
+      "auszahlungsdatum": "2026-12-03 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1286742e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Viktorsberg ",
+      "ort": "Viktorsberg",
+      "postleitzahl": "6836",
+      "auszahlungsdatum": "2026-12-03 00:00:00 +0000",
+      "auszahlungsbetrag": "0.860671e4"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Silbertal ",
+      "ort": "Silbertal",
+      "postleitzahl": "6782",
+      "auszahlungsdatum": "2026-12-03 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1097211e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Silbertal ",
+      "ort": "Silbertal",
+      "postleitzahl": "6782",
+      "auszahlungsdatum": "2026-12-03 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1636836e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Übersaxen ",
+      "ort": "Übersaxen",
+      "postleitzahl": "6834",
+      "auszahlungsdatum": "2026-12-03 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1920561e5"
+    },
+    {
+      "art": "Bundesländerübergreifende Förderungsmaßn. (Bundesverbände)",
+      "empfänger": "Österr. Kuratorium für Landtechnik und -entwicklung",
+      "ort": "Wien",
+      "postleitzahl": "1040",
+      "auszahlungsdatum": "2026-12-03 00:00:00 +0000",
+      "auszahlungsbetrag": "0.43016e3"
+    },
+    {
+      "art": "Förderung der Vorarlberger Fachverbände",
+      "empfänger": "Vlbg. Landes-Segel-Verband",
+      "ort": "Bregenz",
+      "postleitzahl": "6900",
+      "auszahlungsdatum": "2026-12-03 00:00:00 +0000",
+      "auszahlungsbetrag": "0.24e4"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Laterns ",
+      "ort": "Laterns",
+      "postleitzahl": "6830",
+      "auszahlungsdatum": "2026-12-03 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1502179e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Tschagguns ",
+      "ort": "Tschagguns",
+      "postleitzahl": "6774",
+      "auszahlungsdatum": "2026-12-03 00:00:00 +0000",
+      "auszahlungsbetrag": "0.2904401e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Klösterle ",
+      "ort": "Klösterle",
+      "postleitzahl": "6754",
+      "auszahlungsdatum": "2026-12-03 00:00:00 +0000",
+      "auszahlungsbetrag": "0.802433e4"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Tschagguns ",
+      "ort": "Tschagguns",
+      "postleitzahl": "6774",
+      "auszahlungsdatum": "2026-12-03 00:00:00 +0000",
+      "auszahlungsbetrag": "0.4325889e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Sonntag ",
+      "ort": "Sonntag",
+      "postleitzahl": "6731",
+      "auszahlungsdatum": "2026-12-03 00:00:00 +0000",
+      "auszahlungsbetrag": "0.828759e4"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Sonntag ",
+      "ort": "Sonntag",
+      "postleitzahl": "6731",
+      "auszahlungsdatum": "2026-12-03 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1238643e5"
+    },
+    {
+      "art": "Förderungen an die Gemeinden zu den Fahrtkosten für Pflichtschüler",
+      "empfänger": "Gemeinde Schwarzenberg ",
+      "ort": "Schwarzenberg",
+      "postleitzahl": "6867",
+      "auszahlungsdatum": "2026-12-03 00:00:00 +0000",
+      "auszahlungsbetrag": "0.2169977e5"
+    },
+    {
+      "art": "Förderung von Radrouten",
+      "empfänger": "Gemeinde Alberschwende",
+      "ort": "Alberschwende",
+      "postleitzahl": "6861",
+      "auszahlungsdatum": "2026-12-03 00:00:00 +0000",
+      "auszahlungsbetrag": "0.65953e3"
+    },
+    {
+      "art": "Förderungen an die Gemeinden zu den Fahrtkosten für Pflichtschüler",
+      "empfänger": "Gemeinde Schwarzach ",
+      "ort": "Schwarzach",
+      "postleitzahl": "6858",
+      "auszahlungsdatum": "2026-12-03 00:00:00 +0000",
+      "auszahlungsbetrag": "0.722534e4"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Kinderbetreuung im Walgau ",
+      "ort": "Schlins",
+      "postleitzahl": "6824",
+      "auszahlungsdatum": "2026-12-03 00:00:00 +0000",
+      "auszahlungsbetrag": "0.754283e4"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Kinderbetreuung im Walgau ",
+      "ort": "Schlins",
+      "postleitzahl": "6824",
+      "auszahlungsdatum": "2026-12-03 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1480142e5"
+    },
+    {
+      "art": "Förderungen an die Gemeinden zu den Fahrtkosten für Pflichtschüler",
+      "empfänger": "Gemeinde Schwarzach ",
+      "ort": "Schwarzach",
+      "postleitzahl": "6858",
+      "auszahlungsdatum": "2026-12-03 00:00:00 +0000",
+      "auszahlungsbetrag": "0.722534e4"
+    },
+    {
+      "art": "Förderungen an die Gemeinden zu den Fahrtkosten für Pflichtschüler",
+      "empfänger": "Marktgemeinde Schruns ",
+      "ort": "Schruns",
+      "postleitzahl": "6780",
+      "auszahlungsdatum": "2026-12-03 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1086635e5"
+    },
+    {
+      "art": "Förderung von Radrouten",
+      "empfänger": "Marktgemeinde Wolfurt",
+      "ort": "Wolfurt",
+      "postleitzahl": "6922",
+      "auszahlungsdatum": "2026-12-03 00:00:00 +0000",
+      "auszahlungsbetrag": "0.798e4"
+    },
+    {
+      "art": "Förderung Bildende Kunst - Foto",
+      "empfänger": "Viktoria Tremmel",
+      "ort": "Wien",
+      "postleitzahl": "1090",
+      "auszahlungsdatum": "2026-12-03 00:00:00 +0000",
+      "auszahlungsbetrag": "0.25e3"
+    },
+    {
+      "art": "Förderung Bildende Kunst - Foto",
+      "empfänger": "Linus Barta",
+      "ort": "Wien",
+      "postleitzahl": "1080",
+      "auszahlungsdatum": "2026-12-03 00:00:00 +0000",
+      "auszahlungsbetrag": "0.25e3"
+    },
+    {
+      "art": "Förderung Bildende Kunst - Foto",
+      "empfänger": "Antonia Felicitas Boss",
+      "ort": "Bregenz",
+      "postleitzahl": "6900",
+      "auszahlungsdatum": "2026-12-03 00:00:00 +0000",
+      "auszahlungsbetrag": "0.25e3"
+    },
+    {
+      "art": "Förderung Bildende Kunst - Foto",
+      "empfänger": "Mathias Garnitschnig",
+      "ort": "Bregenz",
+      "postleitzahl": "6900",
+      "auszahlungsdatum": "2026-12-03 00:00:00 +0000",
+      "auszahlungsbetrag": "0.25e3"
+    },
+    {
+      "art": "Förderung Bildende Kunst - Foto",
+      "empfänger": "Manfred Egender",
+      "ort": "Bregenz",
+      "postleitzahl": "6900",
+      "auszahlungsdatum": "2026-12-03 00:00:00 +0000",
+      "auszahlungsbetrag": "0.25e3"
+    },
+    {
+      "art": "kostenreduzierte Rechtsberatung für Frauen",
+      "empfänger": "Breinbauer Birgitt Dr.",
+      "ort": "Dornbirn",
+      "postleitzahl": "6850",
+      "auszahlungsdatum": "2026-12-02 00:00:05 +0000",
+      "auszahlungsbetrag": "0.715e2"
+    },
+    {
+      "art": "kostenreduzierte Rechtsberatung für Frauen",
+      "empfänger": "Breinbauer Birgitt Dr.",
+      "ort": "Dornbirn",
+      "postleitzahl": "6850",
+      "auszahlungsdatum": "2026-12-02 00:00:04 +0000",
+      "auszahlungsbetrag": "0.715e2"
+    },
+    {
+      "art": "kostenreduzierte Rechtsberatung für Frauen",
+      "empfänger": "Breinbauer Birgitt Dr.",
+      "ort": "Dornbirn",
+      "postleitzahl": "6850",
+      "auszahlungsdatum": "2026-12-02 00:00:04 +0000",
+      "auszahlungsbetrag": "0.715e2"
+    },
+    {
+      "art": "kostenreduzierte Rechtsberatung für Frauen",
+      "empfänger": "Breinbauer Birgitt Dr.",
+      "ort": "Dornbirn",
+      "postleitzahl": "6850",
+      "auszahlungsdatum": "2026-12-02 00:00:02 +0000",
+      "auszahlungsbetrag": "0.715e2"
+    },
+    {
+      "art": "kostenreduzierte Rechtsberatung für Frauen",
+      "empfänger": "Breinbauer Birgitt Dr.",
+      "ort": "Dornbirn",
+      "postleitzahl": "6850",
+      "auszahlungsdatum": "2026-12-02 00:00:02 +0000",
+      "auszahlungsbetrag": "0.715e2"
+    },
+    {
+      "art": "kostenreduzierte Rechtsberatung für Frauen",
+      "empfänger": "Breinbauer Birgitt Dr.",
+      "ort": "Dornbirn",
+      "postleitzahl": "6850",
+      "auszahlungsdatum": "2026-12-02 00:00:02 +0000",
+      "auszahlungsbetrag": "0.715e2"
+    },
+    {
+      "art": "kostenreduzierte Rechtsberatung für Frauen",
+      "empfänger": "Breinbauer Birgitt Dr.",
+      "ort": "Dornbirn",
+      "postleitzahl": "6850",
+      "auszahlungsdatum": "2026-12-02 00:00:02 +0000",
+      "auszahlungsbetrag": "0.715e2"
+    },
+    {
+      "art": "kostenreduzierte Rechtsberatung für Frauen",
+      "empfänger": "Breinbauer Birgitt Dr.",
+      "ort": "Dornbirn",
+      "postleitzahl": "6850",
+      "auszahlungsdatum": "2026-12-02 00:00:02 +0000",
+      "auszahlungsbetrag": "0.715e2"
+    },
+    {
+      "art": "Filmförderung",
+      "empfänger": "Sarah Katharina Mathis",
+      "ort": "Wien",
+      "postleitzahl": "1080",
+      "auszahlungsdatum": "2026-12-02 00:00:00 +0000",
+      "auszahlungsbetrag": "0.8e3"
+    },
+    {
+      "art": "Förderung Musik",
+      "empfänger": "Jürgen Natter",
+      "ort": "Sulz",
+      "postleitzahl": "6832",
+      "auszahlungsdatum": "2026-12-02 00:00:00 +0000",
+      "auszahlungsbetrag": "0.725e3"
+    },
+    {
+      "art": "Förderung Musik",
+      "empfänger": "Jugendchor Österreich",
+      "ort": "Wien",
+      "postleitzahl": "1010",
+      "auszahlungsdatum": "2026-12-02 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1e4"
+    },
+    {
+      "art": "Förderung Musik",
+      "empfänger": "Verein zur Förderung der kath. Kirchenmusik in Vorarlberg",
+      "ort": "Feldkirch",
+      "postleitzahl": "6800",
+      "auszahlungsdatum": "2026-12-02 00:00:00 +0000",
+      "auszahlungsbetrag": "0.28e5"
+    },
+    {
+      "art": "Jahres- und Halbjahresstipendien an prof. Kunstschaffende",
+      "empfänger": "Larissa Omani Frei",
+      "ort": "Nüziders",
+      "postleitzahl": "6714",
+      "auszahlungsdatum": "2026-12-02 00:00:00 +0000",
+      "auszahlungsbetrag": "0.15e4"
+    },
+    {
+      "art": "Förderung landeskundlicher Projekte",
+      "empfänger": "ORIGINAL Magazin Verlags GmbH",
+      "ort": "Bregenz",
+      "postleitzahl": "6900",
+      "auszahlungsdatum": "2026-12-02 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1e4"
+    },
+    {
+      "art": "Arbeitsmarktförderung",
+      "empfänger": "AQUA Mühle Vorarlberg gGmbH",
+      "ort": "Frastanz",
+      "postleitzahl": "6820",
+      "auszahlungsdatum": "2026-12-02 00:00:00 +0000",
+      "auszahlungsbetrag": "0.2223502e5"
+    },
+    {
+      "art": "Förderung Bildende Kunst - Foto",
+      "empfänger": "Marko Zink",
+      "ort": "Wien",
+      "postleitzahl": "1160",
+      "auszahlungsdatum": "2026-12-02 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1e3"
+    },
+    {
+      "art": "Förderung Museen",
+      "empfänger": "Marktgemeinde Hard",
+      "ort": "Hard",
+      "postleitzahl": "6971",
+      "auszahlungsdatum": "2026-12-02 00:00:00 +0000",
+      "auszahlungsbetrag": "0.25e4"
+    },
+    {
+      "art": "Arbeitsmarktförderung",
+      "empfänger": "Offene Jugendarbeit Dornbirn (kurz: OJAD)",
+      "ort": "Dornbirn",
+      "postleitzahl": "6850",
+      "auszahlungsdatum": "2026-12-02 00:00:00 +0000",
+      "auszahlungsbetrag": "0.478074e5"
+    },
+    {
+      "art": "Arbeitsmarktförderung",
+      "empfänger": "Offene Jugendarbeit Dornbirn (kurz: OJAD)",
+      "ort": "Dornbirn",
+      "postleitzahl": "6850",
+      "auszahlungsdatum": "2026-12-02 00:00:00 +0000",
+      "auszahlungsbetrag": "0.25468e5"
+    },
+    {
+      "art": "Arbeitsmarktförderung",
+      "empfänger": "Offene Jugendarbeit Dornbirn (kurz: OJAD)",
+      "ort": "Dornbirn",
+      "postleitzahl": "6850",
+      "auszahlungsdatum": "2026-12-02 00:00:00 +0000",
+      "auszahlungsbetrag": "0.14061e5"
+    },
+    {
+      "art": "Jahres- und Halbjahresstipendien an prof. Kunstschaffende",
+      "empfänger": "Selina Reiterer",
+      "ort": "Bregenz",
+      "postleitzahl": "6900",
+      "auszahlungsdatum": "2026-12-02 00:00:00 +0000",
+      "auszahlungsbetrag": "0.15e4"
+    },
+    {
+      "art": "Förderung Bildende Kunst - Foto",
+      "empfänger": "Rafet Jonuzi",
+      "ort": "Bregenz",
+      "postleitzahl": "6900",
+      "auszahlungsdatum": "2026-12-02 00:00:00 +0000",
+      "auszahlungsbetrag": "0.25e3"
+    },
+    {
+      "art": "Förderung Musik",
+      "empfänger": "Musikalische Jugend Österreichs (Jeunesses Musicales)",
+      "ort": "Wien",
+      "postleitzahl": "1010",
+      "auszahlungsdatum": "2026-12-02 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1e4"
+    },
+    {
+      "art": "Förderung Bildende Kunst - Foto",
+      "empfänger": "Michael Salvadori",
+      "ort": "Dornbirn",
+      "postleitzahl": "6850",
+      "auszahlungsdatum": "2026-12-02 00:00:00 +0000",
+      "auszahlungsbetrag": "0.25e3"
+    },
+    {
+      "art": "Beitr. f. Bewusstseinsbild. im Natur- und Landschaftssch.",
+      "empfänger": "Gemeinde Höchst",
+      "ort": "Höchst",
+      "postleitzahl": "6973",
+      "auszahlungsdatum": "2026-12-02 00:00:00 +0000",
+      "auszahlungsbetrag": "0.3e3"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Eltern-Kind-Zentrum-Feldkirch ",
+      "ort": "Feldkirch",
+      "postleitzahl": "6800",
+      "auszahlungsdatum": "2026-12-02 00:00:00 +0000",
+      "auszahlungsbetrag": "0.16750523e6"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Eltern-Kind-Treff Rankweil und Brederis",
+      "ort": "Rankweil",
+      "postleitzahl": "6830",
+      "auszahlungsdatum": "2026-12-02 00:00:00 +0000",
+      "auszahlungsbetrag": "0.13575e4"
+    },
+    {
+      "art": "kostenreduzierte Rechtsberatung für Frauen",
+      "empfänger": "Breinbauer Birgitt Dr.",
+      "ort": "Dornbirn",
+      "postleitzahl": "6850",
+      "auszahlungsdatum": "2026-12-02 00:00:00 +0000",
+      "auszahlungsbetrag": "0.715e2"
+    },
+    {
+      "art": "Förderung Bildende Kunst - Foto",
+      "empfänger": "Ausstellungsprojekte Johanniterkirche",
+      "ort": "Feldkirch",
+      "postleitzahl": "6800",
+      "auszahlungsdatum": "2026-12-02 00:00:00 +0000",
+      "auszahlungsbetrag": "0.8e4"
+    },
+    {
+      "art": "Beiträge für Artenschutz- und Biodiverstätsförderung",
+      "empfänger": "Naturschutzverein Rheindelta ",
+      "ort": "Hard",
+      "postleitzahl": "6971",
+      "auszahlungsdatum": "2026-12-02 00:00:00 +0000",
+      "auszahlungsbetrag": "0.571244e4"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Eltern-Kind-Treff Rankweil und Brederis",
+      "ort": "Rankweil",
+      "postleitzahl": "6830",
+      "auszahlungsdatum": "2026-12-02 00:00:00 +0000",
+      "auszahlungsbetrag": "0.354414e4"
+    },
+    {
+      "art": "Förderung von Privatschulen",
+      "empfänger": "Vorarlberger Kinderdorf gem. GmbH ",
+      "ort": "Bregenz",
+      "postleitzahl": "6900",
+      "auszahlungsdatum": "2026-12-01 00:00:00 +0000",
+      "auszahlungsbetrag": "0.6169325e5"
+    },
+    {
+      "art": "Förderung von Privatschulen",
+      "empfänger": "Vorarlberger Kinderdorf gem. GmbH ",
+      "ort": "Bregenz",
+      "postleitzahl": "6900",
+      "auszahlungsdatum": "2026-12-01 00:00:00 +0000",
+      "auszahlungsbetrag": "0.803358e5"
+    },
+    {
+      "art": "Förderung von Radrouten",
+      "empfänger": "Amt der Stadt Bregenz",
+      "ort": "Bregenz",
+      "postleitzahl": "6900",
+      "auszahlungsdatum": "2026-12-01 00:00:00 +0000",
+      "auszahlungsbetrag": "0.654571e4"
+    },
+    {
+      "art": "Förderungen an die Gemeinden zu den Fahrtkosten für Pflichtschüler",
+      "empfänger": "Gemeinde Röthis ",
+      "ort": "Röthis",
+      "postleitzahl": "6832",
+      "auszahlungsdatum": "2026-12-01 00:00:00 +0000",
+      "auszahlungsbetrag": "0.8432e2"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Gemeinde Zwischenwasser ",
+      "ort": "Zwischenwasser",
+      "postleitzahl": "6835",
+      "auszahlungsdatum": "2026-12-01 00:00:00 +0000",
+      "auszahlungsbetrag": "0.5224719e5"
+    },
+    {
+      "art": "Arbeitsmarktförderung",
+      "empfänger": "Ausbildungszentrum Vorarlberg GmbH",
+      "ort": "Hohenems",
+      "postleitzahl": "6845",
+      "auszahlungsdatum": "2026-12-01 00:00:00 +0000",
+      "auszahlungsbetrag": "0.30366112e6"
+    },
+    {
+      "art": "Förd.d.Mannschaftsspitzensport b.gesamtösterr. u.int.Bewerb.",
+      "empfänger": "Schachclub Götzis",
+      "ort": "Götzis",
+      "postleitzahl": "6840",
+      "auszahlungsdatum": "2026-12-01 00:00:00 +0000",
+      "auszahlungsbetrag": "0.102e4"
+    },
+    {
+      "art": "Förd.d.Mannschaftsspitzensport b.gesamtösterr. u.int.Bewerb.",
+      "empfänger": "SCR Altach ",
+      "ort": "Altach",
+      "postleitzahl": "6844",
+      "auszahlungsdatum": "2026-12-01 00:00:00 +0000",
+      "auszahlungsbetrag": "0.25e5"
+    },
+    {
+      "art": "Einzelspitzensportförderung",
+      "empfänger": "Kiano Waibel",
+      "ort": "Hohenems",
+      "postleitzahl": "6845",
+      "auszahlungsdatum": "2026-12-01 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1e4"
+    },
+    {
+      "art": "Einzelspitzensportförderung",
+      "empfänger": "Paul Maier",
+      "ort": "Zwischenwasser",
+      "postleitzahl": "6835",
+      "auszahlungsdatum": "2026-12-01 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1e4"
+    },
+    {
+      "art": "Einzelspitzensportförderung",
+      "empfänger": "Leonhard Junger",
+      "ort": "Rankweil",
+      "postleitzahl": "6830",
+      "auszahlungsdatum": "2026-12-01 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1e4"
+    },
+    {
+      "art": "Förderungen an die Gemeinden zu den Fahrtkosten für Pflichtschüler",
+      "empfänger": "Marktgemeinde Lauterach ",
+      "ort": "Lauterach",
+      "postleitzahl": "6923",
+      "auszahlungsdatum": "2026-12-01 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1818617e5"
+    },
+    {
+      "art": "Einzelspitzensportförderung",
+      "empfänger": "Maximilian Taucher",
+      "ort": "Hohenems",
+      "postleitzahl": "6845",
+      "auszahlungsdatum": "2026-12-01 00:00:00 +0000",
+      "auszahlungsbetrag": "0.2e4"
+    },
+    {
+      "art": "Einzelspitzensportförderung",
+      "empfänger": "Andreas Hofherr",
+      "ort": "Frastanz",
+      "postleitzahl": "6820",
+      "auszahlungsdatum": "2026-12-01 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1e4"
+    },
+    {
+      "art": "Förderung der Vorarlberger Fachverbände",
+      "empfänger": "Vlbg. Faustballverband",
+      "ort": "Schwarzach, Vorarlberg",
+      "postleitzahl": "6858",
+      "auszahlungsdatum": "2026-12-01 00:00:00 +0000",
+      "auszahlungsbetrag": "0.375e3"
+    },
+    {
+      "art": "Förderungen an die Gemeinden zu den Fahrtkosten für Pflichtschüler",
+      "empfänger": "Gemeinde Vandans ",
+      "ort": "Vandans",
+      "postleitzahl": "6773",
+      "auszahlungsdatum": "2026-12-01 00:00:00 +0000",
+      "auszahlungsbetrag": "0.6902871e5"
+    },
+    {
+      "art": "Einzelspitzensportförderung",
+      "empfänger": "Gino Vetter",
+      "ort": "Lustenau",
+      "postleitzahl": "6890",
+      "auszahlungsdatum": "2026-12-01 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1e4"
+    },
+    {
+      "art": "Förderungen an die Gemeinden zu den Fahrtkosten für Pflichtschüler",
+      "empfänger": "Gemeinde Schlins ",
+      "ort": "Schlins",
+      "postleitzahl": "6824",
+      "auszahlungsdatum": "2026-12-01 00:00:00 +0000",
+      "auszahlungsbetrag": "0.33726e3"
+    },
+    {
+      "art": "Beitr. an gemeinnütz. Einricht. z. Sanierung v. Sportstätten",
+      "empfänger": "Schützengilde Blumenegg",
+      "ort": "Bludenz",
+      "postleitzahl": "6700",
+      "auszahlungsdatum": "2026-12-01 00:00:00 +0000",
+      "auszahlungsbetrag": "0.5959e4"
+    },
+    {
+      "art": "Förderungen an die Gemeinden zu den Fahrtkosten für Pflichtschüler",
+      "empfänger": "Schulerhalterverband Allgemeine Sonderschule SPZ Region Kummenberg ",
+      "ort": "Götzis",
+      "postleitzahl": "6840",
+      "auszahlungsdatum": "2026-12-01 00:00:00 +0000",
+      "auszahlungsbetrag": "0.2753552e5"
+    },
+    {
+      "art": "Einzelspitzensportförderung",
+      "empfänger": "Fabian Verschnig",
+      "ort": "Fußach",
+      "postleitzahl": "6972",
+      "auszahlungsdatum": "2026-12-01 00:00:00 +0000",
+      "auszahlungsbetrag": "0.5e3"
+    },
+    {
+      "art": "Förderungen an die Gemeinden zu den Fahrtkosten für Pflichtschüler",
+      "empfänger": "Gemeinde Fontanella ",
+      "ort": "Fontanella",
+      "postleitzahl": "6733",
+      "auszahlungsdatum": "2026-12-01 00:00:00 +0000",
+      "auszahlungsbetrag": "0.406034e4"
+    },
+    {
+      "art": "Förderungen an die Gemeinden zu den Fahrtkosten für Pflichtschüler",
+      "empfänger": "Marktgemeinde Lauterach ",
+      "ort": "Lauterach",
+      "postleitzahl": "6923",
+      "auszahlungsdatum": "2026-12-01 00:00:00 +0000",
+      "auszahlungsbetrag": "0.8432e2"
+    },
+    {
+      "art": "Förderungen an die Gemeinden zu den Fahrtkosten für Pflichtschüler",
+      "empfänger": "Marktgemeinde Nenzing ",
+      "ort": "Nenzing",
+      "postleitzahl": "6710",
+      "auszahlungsdatum": "2026-12-01 00:00:00 +0000",
+      "auszahlungsbetrag": "0.2516023e5"
+    },
+    {
+      "art": "Förderungen an die Gemeinden zu den Fahrtkosten für Pflichtschüler",
+      "empfänger": "Marktgemeinde Nenzing ",
+      "ort": "Nenzing",
+      "postleitzahl": "6710",
+      "auszahlungsdatum": "2026-12-01 00:00:00 +0000",
+      "auszahlungsbetrag": "0.8432e2"
+    },
+    {
+      "art": "Förderungen an die Gemeinden zu den Fahrtkosten für Pflichtschüler",
+      "empfänger": "Gemeinde Raggal ",
+      "ort": "Raggal",
+      "postleitzahl": "6741",
+      "auszahlungsdatum": "2026-12-01 00:00:00 +0000",
+      "auszahlungsbetrag": "0.18865e3"
+    },
+    {
+      "art": "Förderungen an die Gemeinden zu den Fahrtkosten für Pflichtschüler",
+      "empfänger": "Marktgemeinde Rankweil ",
+      "ort": "Rankweil",
+      "postleitzahl": "6830",
+      "auszahlungsdatum": "2026-12-01 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1137963e5"
+    },
+    {
+      "art": "Förderungen an die Gemeinden zu den Fahrtkosten für Pflichtschüler",
+      "empfänger": "Marktgemeinde Rankweil ",
+      "ort": "Rankweil",
+      "postleitzahl": "6830",
+      "auszahlungsdatum": "2026-12-01 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1160715e5"
+    },
+    {
+      "art": "Förderungen an die Gemeinden zu den Fahrtkosten für Pflichtschüler",
+      "empfänger": "Marktgemeinde Wolfurt ",
+      "ort": "Wolfurt",
+      "postleitzahl": "6922",
+      "auszahlungsdatum": "2026-12-01 00:00:00 +0000",
+      "auszahlungsbetrag": "0.2009055e5"
+    },
+    {
+      "art": "Einzelspitzensportförderung",
+      "empfänger": "Theresia Mohr",
+      "ort": "Andelsbuch",
+      "postleitzahl": "6866",
+      "auszahlungsdatum": "2026-12-01 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1e4"
+    },
+    {
+      "art": "Förderung von Privatschulen",
+      "empfänger": "Schulträgerverein Marienberg in Bregenz ",
+      "ort": "Bregenz",
+      "postleitzahl": "6900",
+      "auszahlungsdatum": "2026-12-01 00:00:00 +0000",
+      "auszahlungsbetrag": "0.3866915e5"
+    },
+    {
+      "art": "Förderung Bildende Kunst - Foto",
+      "empfänger": "Christine Katscher",
+      "ort": "Dornbirn",
+      "postleitzahl": "6850",
+      "auszahlungsdatum": "2026-12-01 00:00:00 +0000",
+      "auszahlungsbetrag": "0.25e3"
+    },
+    {
+      "art": "Förderung Kulturinitiativen, Zentren",
+      "empfänger": "Bregenzer Festspiele GmbH",
+      "ort": "Bregenz",
+      "postleitzahl": "6900",
+      "auszahlungsdatum": "2026-12-01 00:00:00 +0000",
+      "auszahlungsbetrag": "0.4158e5"
+    },
+    {
+      "art": "Einzelspitzensportförderung",
+      "empfänger": "Aurea Wutschka",
+      "ort": "Lauterach",
+      "postleitzahl": "6923",
+      "auszahlungsdatum": "2026-11-30 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1e4"
+    },
+    {
+      "art": "Betriebsaufwandes von SPZ für speziell betreute basale Kinder",
+      "empfänger": "Stadt Dornbirn ",
+      "ort": "Dornbirn",
+      "postleitzahl": "6850",
+      "auszahlungsdatum": "2026-11-30 00:00:00 +0000",
+      "auszahlungsbetrag": "0.480579e5"
+    },
+    {
+      "art": "Förderwesen Frauen und Gleichstellung",
+      "empfänger": "Stadtgemeinde Hohenems",
+      "ort": "Hohenems",
+      "postleitzahl": "6845",
+      "auszahlungsdatum": "2026-11-30 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1e4"
+    },
+    {
+      "art": "Chancen für Mädchen im Mannschaftssport",
+      "empfänger": "Fußballclub Schlins",
+      "ort": "Schlins",
+      "postleitzahl": "6824",
+      "auszahlungsdatum": "2026-11-30 00:00:00 +0000",
+      "auszahlungsbetrag": "0.25e3"
+    },
+    {
+      "art": "Förderung der Vorarlberger Fachverbände",
+      "empfänger": "Vlbg. Ringerverband",
+      "ort": "Mäder",
+      "postleitzahl": "6841",
+      "auszahlungsdatum": "2026-11-30 00:00:00 +0000",
+      "auszahlungsbetrag": "0.45e4"
+    },
+    {
+      "art": "Förderung der Vorarlberger Fachverbände",
+      "empfänger": "Vlbg. Kletterverband",
+      "ort": "Dornbirn",
+      "postleitzahl": "6850",
+      "auszahlungsdatum": "2026-11-30 00:00:00 +0000",
+      "auszahlungsbetrag": "0.45e2"
+    },
+    {
+      "art": "Förderung der Vorarlberger Fachverbände",
+      "empfänger": "Vlbg. Kletterverband",
+      "ort": "Dornbirn",
+      "postleitzahl": "6850",
+      "auszahlungsdatum": "2026-11-30 00:00:00 +0000",
+      "auszahlungsbetrag": "0.45e3"
+    },
+    {
+      "art": "Förderung der Vorarlberger Fachverbände",
+      "empfänger": "Vlbg. Judoverband",
+      "ort": "Dornbirn",
+      "postleitzahl": "6850",
+      "auszahlungsdatum": "2026-11-30 00:00:00 +0000",
+      "auszahlungsbetrag": "0.135e5"
+    },
+    {
+      "art": "Förderung des Personals in elementarpädagogischen Einrichtungen",
+      "empfänger": "Spielwiese-Verein zur Kinderbetreuung ",
+      "ort": "Feldkirch",
+      "postleitzahl": "6800",
+      "auszahlungsdatum": "2026-11-30 00:00:00 +0000",
+      "auszahlungsbetrag": "0.759068e4"
+    },
+    {
+      "art": "Beiträge an Unternehmen zur Errichtung/Sanierung von Sportstätten",
+      "empfänger": "SCR Altach Sportanlagen GmbH",
+      "ort": "Altach",
+      "postleitzahl": "6844",
+      "auszahlungsdatum": "2026-11-30 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1e6"
+    },
+    {
+      "art": "Förderung der Vorarlberger Fachverbände",
+      "empfänger": "Vlbg. Kletterverband",
+      "ort": "Dornbirn",
+      "postleitzahl": "6850",
+      "auszahlungsdatum": "2026-11-30 00:00:00 +0000",
+      "auszahlungsbetrag": "0.415e3"
+    },
+    {
+      "art": "Beiträge an Unternehmen zur Errichtung/Sanierung von Sportstätten",
+      "empfänger": "SC Austria Lustenau GmbH",
+      "ort": "Lustenau",
+      "postleitzahl": "6890",
+      "auszahlungsdatum": "2026-11-30 00:00:00 +0000",
+      "auszahlungsbetrag": "0.2e5"
+    },
+    {
+      "art": "Förderung der Vorarlberger Fachverbände",
+      "empfänger": "Vlbg. Kletterverband",
+      "ort": "Dornbirn",
+      "postleitzahl": "6850",
+      "auszahlungsdatum": "2026-11-30 00:00:00 +0000",
+      "auszahlungsbetrag": "0.546e3"
+    },
+    {
+      "art": "Förderung der Vorarlberger Fachverbände",
+      "empfänger": "Vlbg. Minigolfsportverband ",
+      "ort": "Rankweil",
+      "postleitzahl": "6830",
+      "auszahlungsdatum": "2026-11-30 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1e4"
+    },
+    {
+      "art": "Einzelspitzensportförderung",
+      "empfänger": "Chiara-Belinda Schuler",
+      "ort": "Hörbranz",
+      "postleitzahl": "6912",
+      "auszahlungsdatum": "2026-11-30 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1e4"
+    },
+    {
+      "art": "Beitr. an gemeinnütz. Einricht. z. Sanierung v. Sportstätten",
+      "empfänger": "Yachtclub Hard",
+      "ort": "Hard, Vorarlberg",
+      "postleitzahl": "6971",
+      "auszahlungsdatum": "2026-11-30 00:00:00 +0000",
+      "auszahlungsbetrag": "0.5547e4"
+    },
+    {
+      "art": "Förd.d.Mannschaftsspitzensport b.gesamtösterr. u.int.Bewerb.",
+      "empfänger": "VfB Hohenems",
+      "ort": "Hohenems",
+      "postleitzahl": "6845",
+      "auszahlungsdatum": "2026-11-30 00:00:00 +0000",
+      "auszahlungsbetrag": "0.476e4"
+    },
+    {
+      "art": "Förd.d.Mannschaftsspitzensport b.gesamtösterr. u.int.Bewerb.",
+      "empfänger": "VfB Hohenems",
+      "ort": "Hohenems",
+      "postleitzahl": "6845",
+      "auszahlungsdatum": "2026-11-30 00:00:00 +0000",
+      "auszahlungsbetrag": "0.24e4"
+    },
+    {
+      "art": "Förd.d.Mannschaftsspitzensport b.gesamtösterr. u.int.Bewerb.",
+      "empfänger": "Fußballclub Lauterach",
+      "ort": "Lauterach",
+      "postleitzahl": "6923",
+      "auszahlungsdatum": "2026-11-30 00:00:00 +0000",
+      "auszahlungsbetrag": "0.396e4"
+    },
+    {
+      "art": "Förd.d.Mannschaftsspitzensport b.gesamtösterr. u.int.Bewerb.",
+      "empfänger": "Fußballclub Wolfurt",
+      "ort": "Wolfurt",
+      "postleitzahl": "6922",
+      "auszahlungsdatum": "2026-11-30 00:00:00 +0000",
+      "auszahlungsbetrag": "0.4e4"
+    },
+    {
+      "art": "Förd.d.Mannschaftsspitzensport b.gesamtösterr. u.int.Bewerb.",
+      "empfänger": "Sport Billardclub Feldkirch",
+      "ort": "Feldkirch-Tisis",
+      "postleitzahl": "6800",
+      "auszahlungsdatum": "2026-11-30 00:00:00 +0000",
+      "auszahlungsbetrag": "0.28e3"
+    },
+    {
+      "art": "Energieförderung",
+      "empfänger": "Elisabeth Bohner",
+      "ort": "Lustenau",
+      "postleitzahl": "6890",
+      "auszahlungsdatum": "2026-11-30 00:00:00 +0000",
+      "auszahlungsbetrag": "0.3e4"
+    },
+    {
+      "art": "Energieförderung",
+      "empfänger": "Rainer Michael Schallert",
+      "ort": "Bürserberg",
+      "postleitzahl": "6707",
+      "auszahlungsdatum": "2026-11-30 00:00:00 +0000",
+      "auszahlungsbetrag": "0.38e4"
+    },
+    {
+      "art": "Energieförderung",
+      "empfänger": "Martin Georg Kriß",
+      "ort": "Göfis",
+      "postleitzahl": "6811",
+      "auszahlungsdatum": "2026-11-30 00:00:00 +0000",
+      "auszahlungsbetrag": "0.15e4"
+    },
+    {
+      "art": "Energieförderung",
+      "empfänger": "Walter Beck",
+      "ort": "Nenzing",
+      "postleitzahl": "6710",
+      "auszahlungsdatum": "2026-11-30 00:00:00 +0000",
+      "auszahlungsbetrag": "0.2e4"
+    },
+    {
+      "art": "Energieförderung",
+      "empfänger": "Eckhard Dobler",
+      "ort": "Fraxern",
+      "postleitzahl": "6833",
+      "auszahlungsdatum": "2026-11-30 00:00:00 +0000",
+      "auszahlungsbetrag": "0.1e4"
+    },
+    {
+      "art": "Energieförderung",
+      "empfänger": "Pascal Wulz",
+      "ort": "Ludesch",
+      "postleitzahl": "6713",
+      "auszahlungsdatum": "2026-11-30 00:00:00 +0000",
+      "auszahlungsbetrag": "0.15e4"
+    },
+    {
+      "art": "Energieförderung",
+      "empfänger": "Rainer Michael Schallert",
+      "ort": "Bürserberg",
+      "postleitzahl": "6707",
+      "auszahlungsdatum": "2026-11-30 00:00:00 +0000",
+      "auszahlungsbetrag": "0.38e4"
+    },
+    {
+      "art": "Energieförderung",
+      "empfänger": "Martin Georg Kriß",
+      "ort": "Göfis",
+      "postleitzahl": "6811",
+      "auszahlungsdatum": "2026-11-30 00:00:00 +0000",
+      "auszahlungsbetrag": "0.15e4"
+    },
+    {
+      "art": "Energieförderung",
+      "empfänger": "Birgit Gebhard",
+      "ort": "Nüziders",
+      "postleitzahl": "6714",
+      "auszahlungsdatum": "2026-11-30 00:00:00 +0000",
+      "auszahlungsbetrag": "0.15e4"
+    },
+    {
+      "art": "Energieförderung",
+      "empfänger": "David Gasser",
+      "ort": "Lustenau",
+      "postleitzahl": "6890",
+      "auszahlungsdatum": "2026-11-30 00:00:00 +0000",
+      "auszahlungsbetrag": "0.3e4"
+    },
+    {
+      "art": "Energieförderung",
+      "empfänger": "Ingrid Summer",
+      "ort": "Altach",
+      "postleitzahl": "6844",
+      "auszahlungsdatum": "2026-11-30 00:00:00 +0000",
+      "auszahlungsbetrag": "0.15e4"
+    },
+    {
+      "art": "Energieförderung",
+      "empfänger": "Andreas Kühne",
+      "ort": "Meiningen",
+      "postleitzahl": "6812",
+      "auszahlungsdatum": "2026-11-30 00:00:00 +0000",
+      "auszahlungsbetrag": "0.3e4"
+    },
+    {
+      "art": "Energieförderung",
+      "empfänger": "Kornelia Maria Spiß",
+      "ort": "Nenzing",
+      "postleitzahl": "6820",
+      "auszahlungsdatum": "2026-11-30 00:00:00 +0000",
+      "auszahlungsbetrag": "0.15e4"
+    },
+    {
+      "art": "Energieförderung",
+      "empfänger": "Hubert Fleisch",
+      "ort": "Weiler",
+      "postleitzahl": "6837",
+      "auszahlungsdatum": "2026-11-30 00:00:00 +0000",
+      "auszahlungsbetrag": "0.15e4"
+    },
+    {
+      "art": "Energieförderung",
+      "empfänger": "Norbert Hubert Schuchter",
+      "ort": "Nenzing",
+      "postleitzahl": "6710",
+      "auszahlungsdatum": "2026-11-30 00:00:00 +0000",
+      "auszahlungsbetrag": "0.2e4"
+    },
+    {
+      "art": "Energieförderung",
+      "empfänger": "Karin Walli Elisabeth Riem",
+      "ort": "Hard",
+      "postleitzahl": "6971",
+      "auszahlungsdatum": "2026-11-30 00:00:00 +0000",
+      "auszahlungsbetrag": "0.4e4"
+    },
+    {
+      "art": "Energieförderung",
+      "empfänger": "Siegfried Josef Pedevilla",
+      "ort": "Koblach",
+      "postleitzahl": "6842",
+      "auszahlungsdatum": "2026-11-30 00:00:00 +0000",
+      "auszahlungsbetrag": "0.2e4"
+    },
     {
       "art": "Förderung Museen",
       "empfänger": "inatura Erlebnis Naturschau GmbH",
